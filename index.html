@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year, Lavanya! ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cedarville+Cursive&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page" id="page-1-greeting">
+        <div class="greeting-box">
+            <div class="visual-element-top">
+                <span class="cat-icon">😺🎄</span>
+            </div>
+
+            <h1 class="main-title-script">
+                HAPPY NEW YEAR TO YOU LAVANYA!
+            </h1>
+            
+            <p class="body-text">
+                Thanks for being part of my 2025, now let's make 2026 even better!
+            </p>
+
+            <div class="visual-element-center">
+                <span class="bbq-icon">🍖🍓</span>
+            </div>
+            
+            <p class="made-with-care">
+                MADE WITH CARE ✨ GREETINGS
+            </p>
+
+            <button class="continue-btn" data-target="page-2-card">
+                CONTINUE &rarr;
+            </button>
+        </div>
+    </div>
+
+
+    <div class="page hidden" id="page-2-card">
+        <div class="card-title-container">
+            <p class="subtitle">simple, honest & heartfelt</p>
+            <h2 class="section-title">A Few Things I Want To Say To You ✨</h2>
+        </div>
+
+        <div class="card-flip-container">
+            <div class="flip-card">
+                <div class="flip-card-face flip-card-front" onclick="document.querySelector('.flip-card').classList.toggle('is-flipped');">
+                    <p class="flip-instruction">Tap to flip 📝</p>
+                    <div class="card-thought-image">
+                        <span class="kitten-image">🐈🎁</span>
+                    </div>
+                    <div class="card-thought-text">
+                        <p class="thought-title">A Thought:</p>
+                        <p>Your presence has a way of making things better.</p>
+                        <span class="sparkle">✨</span>
+                    </div>
+                </div>
+
+                <div class="flip-card-face flip-card-back" onclick="document.querySelector('.flip-card').classList.toggle('is-flipped');">
+                    <div class="back-message-container">
+                        <p class="back-message">You make moments<br>feel lighter 🤍</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="continue-btn small-margin" data-target="page-3-songs">
+            NEXT &rarr;
+        </button>
+    </div>
+
+
+    <div class="page hidden" id="page-3-songs">
+        <div class="cassette-container">
+            <div class="card-title-container">
+                <p class="subtitle cassette-subtitle">Dedicated To You</p>
+                <h2 class="section-title cassette-title">Songs That Match Your Vibes 🎵</h2>
+            </div>
+            
+            <div class="cassette">
+                <div class="cassette-label">
+                    <span class="metadata-left">Type II / CrO2</span>
+                    <span class="metadata-right">SIDE A</span>
+                    <a href="https://www.youtube.com/results?search_query=High+On+You" target="_blank" class="song-title">High On You</a>
+                    <p class="song-vibe">GOOD VIBES ONLY</p>
+                </div>
+                <div class="tape-wheels"></div>
+            </div>
+
+            <div class="cassette">
+                <div class="cassette-label">
+                    <span class="metadata-left">Type II / CrO2</span>
+                    <span class="metadata-right">SIDE A</span>
+                    <a href="https://www.youtube.com/results?search_query=For+a+Reason" target="_blank" class="song-title">For a Reason</a>
+                    <p class="song-vibe">SOME MOMENTS JUST FEEL RIGHT</p>
+                </div>
+                <div class="tape-wheels"></div>
+            </div>
+
+            <button class="continue-btn" data-target="page-4-goals">
+                CONTINUE &rarr;
+            </button>
+        </div>
+    </div>
+
+
+    <div class="page hidden" id="page-4-goals">
+        <div class="goals-container">
+            <h2 class="section-title goals-title">Goals for 2026<br>Bucket List</h2>
+            
+            <ul class="bucket-list">
+                <li>
+                    <input type="checkbox" id="goal1" disabled><label for="goal1">
+                        <span class="icon">🌍</span> Visit a place you've always wanted to see
+                    </label>
+                </li>
+                <li>
+                    <input type="checkbox" id="goal2" disabled><label for="goal2">
+                        <span class="icon">📚</span> Learn or read more consistently
+                    </label>
+                </li>
+                <li>
+                    <input type="checkbox" id="goal3" disabled><label for="goal3">
+                        <span class="icon">🧘</span> Take better care of your mind and body
+                    </label>
+                </li>
+                <li>
+                    <input type="checkbox" id="goal4" disabled><label for="goal4">
+                        <span class="icon">❤️</span> Spend quality time with people who matter
+                    </label>
+                </li>
+            </ul>
+            
+            <p class="ready-text">Ready to step into 2026?</p>
+            
+            <button class="continue-btn final-btn" data-target="page-4-goals">
+                LET'S GO! &rarr;
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
